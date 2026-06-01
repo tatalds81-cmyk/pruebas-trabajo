@@ -1,0 +1,16 @@
+{
+  "name": "api-test",
+  "version": "1.0.0",
+  "description": "API sencilla con Express para pruebas con Jest y Supertest",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.3"
+  }
+}

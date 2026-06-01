@@ -1,0 +1,16 @@
+{
+  "name": "pruebas-jest-ej",
+  "version": "1.0.0",
+  "description": "Actividad de pruebas automatizadas con Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
